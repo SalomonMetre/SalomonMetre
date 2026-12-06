@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm <a href="https://salomonmetre.github.io/"> Salomon Metre </a></h1>
-<p align="center"> understanding computers bit by bit </p>
+<p align="center"> a human trying to understand computers bit by bit </p>
 
 <!-- - 🌱 I’m currently learning **More NLP...**
 
